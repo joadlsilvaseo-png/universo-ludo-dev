@@ -17,8 +17,10 @@ content:
       field: create
     view:
       primary: title
-      sort: title
-      order: asc
+      sort: [title]
+      default:
+        sort: title
+        order: asc
     fields:
       - name: title
         label: Título do artigo
