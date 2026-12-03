@@ -1,16 +1,5 @@
 [
   {
-    "slug": "campeonatos-pokemon-lorcana-guarulhos-dezembro-2026-janeiro-2027",
-    "title": "Campeonatos de Pokémon TCG e Disney Lorcana em Guarulhos: dezembro de 2026 e janeiro de 2027",
-    "summary": "Confira as datas e inscrições dos campeonatos de Pokémon TCG e Disney Lorcana em Guarulhos, escolinhas de One Piece e eventos de TCG em São Paulo.",
-    "category": "Eventos e Campeonatos",
-    "date": "2026-11-30",
-    "image": "/assets/materias/9e069a4c-aff6-4fff-afd9-603c8791eb4b.jpg",
-    "imageAlt": "Jogadores de Pokémon TCG reunidos em evento presencial na Universo Ludo, em Guarulhos.",
-    "url": "/ludo-conecta/materias/campeonatos-pokemon-lorcana-guarulhos-dezembro-2026-janeiro-2027/",
-    "featured": false
-  },
-  {
     "slug": "como-vender-cartas-pokemon-com-seguranca",
     "title": "Como vender cartas Pokémon com segurança? Guia para colecionadores",
     "summary": "Saiba onde vender cartas Pokémon com segurança, como avaliar preços, negociar com lojas e colecionadores, vender Bulk e evitar golpes.",
@@ -19,6 +8,17 @@
     "image": "/assets/materias/como-vender-cartas-pokemon-com-seguranca.webp",
     "imageAlt": "Coleção de cartas Pokémon variadas organizadas sobre uma superfície.",
     "url": "/ludo-conecta/materias/como-vender-cartas-pokemon-com-seguranca/",
+    "featured": false
+  },
+  {
+    "slug": "campeonatos-pokemon-lorcana-guarulhos-dezembro-2026-janeiro-2027",
+    "title": "Campeonatos de Pokémon TCG e Disney Lorcana em Guarulhos: dezembro de 2026 e janeiro de 2027",
+    "summary": "Confira as datas e inscrições dos campeonatos de Pokémon TCG e Disney Lorcana em Guarulhos, escolinhas de One Piece e eventos de TCG em São Paulo.",
+    "category": "Eventos e Campeonatos",
+    "date": "2026-11-03",
+    "image": "/assets/materias/campeonatos-pokemon-lorcana-guarulhos.webp",
+    "imageAlt": "Jogadores de Pokémon TCG reunidos em evento presencial na Universo Ludo, em Guarulhos.",
+    "url": "/ludo-conecta/materias/campeonatos-pokemon-lorcana-guarulhos-dezembro-2026-janeiro-2027/",
     "featured": false
   }
 ]
