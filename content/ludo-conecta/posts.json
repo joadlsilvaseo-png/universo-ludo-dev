@@ -1,5 +1,16 @@
 [
   {
+    "slug": "campeonatos-pokemon-lorcana-guarulhos-dezembro-2026-janeiro-2027",
+    "title": "Campeonatos de Pokémon TCG e Disney Lorcana em Guarulhos: dezembro de 2026 e janeiro de 2027",
+    "summary": "Confira as datas e inscrições dos campeonatos de Pokémon TCG e Disney Lorcana em Guarulhos, escolinhas de One Piece e eventos de TCG em São Paulo.",
+    "category": "Eventos e Campeonatos",
+    "date": "2026-12-03",
+    "image": "/assets/materias/campeonatos-pokemon-lorcana-guarulhos.webp",
+    "imageAlt": "Jogadores de Pokémon TCG reunidos em evento presencial na Universo Ludo, em Guarulhos.",
+    "url": "/ludo-conecta/materias/campeonatos-pokemon-lorcana-guarulhos-dezembro-2026-janeiro-2027/",
+    "featured": true
+  },
+  {
     "slug": "como-vender-cartas-pokemon-com-seguranca",
     "title": "Como vender cartas Pokémon com segurança? Guia para colecionadores",
     "summary": "Saiba onde vender cartas Pokémon com segurança, como avaliar preços, negociar com lojas e colecionadores, vender Bulk e evitar golpes.",
@@ -19,17 +30,6 @@
     "image": "/assets/materias/aluguel-de-jogos-de-tabuleiro-em-guarulhos.webp",
     "imageAlt": "Grupo de amigos se divertindo com jogos de tabuleiro durante um encontro.",
     "url": "/ludo-conecta/materias/aluguel-de-jogos-de-tabuleiro-em-guarulhos/",
-    "featured": false
-  },
-  {
-    "slug": "campeonatos-pokemon-lorcana-guarulhos-dezembro-2026-janeiro-2027",
-    "title": "Campeonatos de Pokémon TCG e Disney Lorcana em Guarulhos: dezembro de 2026 e janeiro de 2027",
-    "summary": "Confira as datas e inscrições dos campeonatos de Pokémon TCG e Disney Lorcana em Guarulhos, escolinhas de One Piece e eventos de TCG em São Paulo.",
-    "category": "Eventos e Campeonatos",
-    "date": "2026-12-03",
-    "image": "/assets/materias/campeonatos-pokemon-lorcana-guarulhos.webp",
-    "imageAlt": "Jogadores de Pokémon TCG reunidos em evento presencial na Universo Ludo, em Guarulhos.",
-    "url": "/ludo-conecta/materias/campeonatos-pokemon-lorcana-guarulhos-dezembro-2026-janeiro-2027/",
     "featured": false
   }
 ]
